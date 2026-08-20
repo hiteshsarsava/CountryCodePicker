@@ -94,6 +94,7 @@ class MyAppState extends State<MyApp> {
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
       ],
+      locale: const Locale("ar"),
       home: Scaffold(
         appBar: AppBar(
           title: const Text('CountryPicker Example'),

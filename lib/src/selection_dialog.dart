@@ -187,11 +187,7 @@ class _SelectionDialogState extends State<SelectionDialog> {
           if (widget.showFlag!)
             Flexible(
               child: Container(
-                margin: Directionality.of(context) ==
-                        TextDirection
-                            .ltr // Here Adding padding depending on the locale language direction
-                    ? const EdgeInsets.only(right: 16.0)
-                    : const EdgeInsets.only(left: 16.0),
+                margin: const EdgeInsetsDirectional.only(end: 16.0),
                 decoration: widget.flagDecoration,
                 clipBehavior:
                     widget.flagDecoration == null ? Clip.none : Clip.hardEdge,
