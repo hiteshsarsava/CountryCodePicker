@@ -18,6 +18,17 @@ Check the example on web! https://imtoori.dev/CountryCodePicker/#/
 <img src="https://raw.githubusercontent.com/Salvatore-Giordano/CountryCodePicker/master/screenshots/screen1.png" width="240"/>
 <img src="https://raw.githubusercontent.com/Salvatore-Giordano/CountryCodePicker/master/screenshots/screen2.png" width="240"/>
 
+## Installation
+
+Add below lib in your pubspec.yaml file.
+
+```dart
+  country_code_picker:
+    git:
+      url: https://github.com/hiteshsarsava/CountryCodePicker
+      ref: 0.0.1 // Check the release section for the latest version.
+```
+
 ## Usage
 
 Just put the component in your application setting the onChanged callback.
